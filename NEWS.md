@@ -2,12 +2,12 @@
 
 ## Documentation
 
-* Added the "Posit Table Contest 2025: The Best Pharma Table" vignette
-  (`vignette("table_contest")`) showcasing the winning entry of the pharma
+* Linked to the winning Best Pharma Table entry from the 2025 Posit Table
+  Contest in the README (#30).
 * Added an example using a `tflmetaR` sample workbook to process output
   metadata (titles, footnotes and headers) for a loop of outputs in the
   "Multi-Page and Multi-Figure Examples" vignette (#28).
-  
+
 ## Miscellaneous
 
 * Added an AI agent skill, `inst/skills/gridify/SKILL.md`, describing how to write correct `gridify` code (#26).
