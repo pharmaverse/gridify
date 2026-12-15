@@ -394,7 +394,7 @@ final_grob
 #>             "cm", "null", "cm", "lines", "cm", "cm")), widths = grid::unit(c(0.33, 
 #>         0.33, 0.33), c("npc", "npc", "npc")))))))
 #> attr(,"env")
-#> <environment: 0x561a8b35af98>
+#> <environment: 0x5d6440634950>
 ```
 
 `gridify` uses meta-programming to capture all `grid` calls needed to
