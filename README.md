@@ -147,6 +147,12 @@ For more information please visit the following vignettes:
   `vignette("transparency", package = "gridify")` - How to extract the
   raw grid code to reproduce a `gridify` object.
 
+## Posit Table Contest 2025
+
+A `gt` table framed with `gridify` won **The Best Pharma Table** at the
+[2025 Posit Table Contest](https://posit.co/blog/2025-table-contest-winners/).
+See the [original submission](https://github.com/rich-iannone/table-contest/discussions/18).
+
 ## Non Editable Outputs
 
 `gridify` outputs are graphical — they **cannot be hand-edited** like
